@@ -20,9 +20,11 @@ import tensorrec
 model = tensorrec.TensorRec()
 
 # Generate some dummy data
-interactions, user_features, item_features = tensorrec.util.generate_dummy_data(num_users=100,
-                                                                                num_items=150,
-                                                                                interaction_density=.05)
+interactions, user_features, item_features = tensorrec.util.generate_dummy_data(
+    num_users=100,
+    num_items=150,
+    interaction_density=.05
+)
 
 # Fit the model for 5 epochs
 model.fit(interactions, user_features, item_features, epochs=5, verbose=True)

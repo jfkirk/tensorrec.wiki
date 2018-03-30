@@ -1,5 +1,7 @@
 TensorRec allows you to define the algorithm that will be used to compute latent representations (also known as embeddings) of your users and items. You can define a custom representation function yourself, or you can use a pre-made representation function that comes with TensorRec in [tensorrec.representation_graphs](tensorrec/representation_graphs.py).
 
+Representation functions for users or items are selected separately.
+
 #### LinearRepresentationGraph
 Calculates the representation by passing the features through a linear embedding.
 

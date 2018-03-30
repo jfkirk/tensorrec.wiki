@@ -1,9 +1,9 @@
 ## What is TensorRec?
 TensorRec is a Python recommendation system that allows you to quickly develop recommendation algorithms and customize them using TensorFlow.
 
-TensorRec lets you to customize your recommendation system's embedding functions and loss functions while TensorRec handles the data manipulation, scoring, and ranking to generate recommendations.
+TensorRec lets you to customize your recommendation system's [representation functions](https://github.com/jfkirk/tensorrec/wiki/Representation-Graphs), [prediction function](https://github.com/jfkirk/tensorrec/wiki/Prediction-Graphs), and [loss function](https://github.com/jfkirk/tensorrec/wiki/Loss-Graphs) while TensorRec handles the data manipulation, scoring, and ranking to generate recommendations.
 
-A TensorRec system consumes three pieces of data: `user_features`, `item_features`, and `interactions`. It uses this data to learn to make and rank recommendations.
+A TensorRec system consumes [three pieces of data](https://github.com/jfkirk/tensorrec/wiki/Input-Data): `user_features`, `item_features`, and `interactions`. It uses this data to learn to make and rank recommendations.
 
 For more information, and for an outline of this project, please read [this blog post](https://medium.com/@jameskirk1/tensorrec-a-recommendation-engine-framework-in-tensorflow-d85e4f0874e8).
 

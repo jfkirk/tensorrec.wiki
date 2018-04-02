@@ -1,4 +1,4 @@
-TensorRec allows you to define the algorithm that will be used to compute loss for a set of recommendation predictions.  
+TensorRec allows you to define the algorithm that will be used to compute loss for a set of recommendations.  
 You can define a custom loss function yourself, or you can use a pre-made loss function that comes with TensorRec in [tensorrec.loss_graphs](tensorrec/loss_graphs.py).
 
 #### RMSELossGraph

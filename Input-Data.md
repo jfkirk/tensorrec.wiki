@@ -8,7 +8,7 @@ When TensorRec learns, it is learning to transform the user and item features in
 
 The algorithm used to transform features in to low-dimensional representations is called the representation graph. The algorithm used to transform a user representation and an item representation in to a prediction is called the prediction graph. The algorithm used to learn from predictions and interactions is called the loss graph. These three graphs are configurable components of a TensorRec system.
 
-![TensorRec System Diagram](https://raw.githubusercontent.com/jfkirk/tensorrec/2b115973881a1ac6d5415a033493bca0ebf19ae8/examples/system_diagram.png)
+![TensorRec System Diagram](https://raw.githubusercontent.com/jfkirk/tensorrec/master/examples/system_diagram.png)
 
 ## Examples
 

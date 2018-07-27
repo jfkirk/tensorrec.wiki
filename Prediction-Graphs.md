@@ -9,6 +9,6 @@ This prediction function calculates the prediction as the dot product between th
 This prediction function calculates the prediction as the cosine between the user and item representations.  
 `Prediction = cos(user_repr, item_repr)`
 
-#### EuclidianSimilarityPredictionGraph
-This prediction function calculates the prediction as the negative euclidian distance between the user and item representations.  
+#### EuclideanSimilarityPredictionGraph
+This prediction function calculates the prediction as the negative euclidean distance between the user and item representations.  
 `Prediction = -1 * sqrt(sum((user_repr - item_repr)^2))`
